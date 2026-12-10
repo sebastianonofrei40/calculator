@@ -46,6 +46,4 @@ def process_calculation(operation, a_text, b_text):
         status = 'ERROR'
         error_code = 'INVALID_NUMBER'
 
-
-
     return(status, result, error_code)
